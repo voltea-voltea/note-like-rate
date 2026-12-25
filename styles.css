@@ -1,0 +1,41 @@
+/* スキ率・ビュー率 共通バッジ */
+.note-metric-badge,
+.note-like-rate-badge,
+.note-view-rate-badge {
+  display: inline-block;
+  margin-top: 4px;
+  margin-left: 6px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1.4;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* バッジ色付け（黄色・ピンク） */
+.note-badge-yellow {
+  background-color: #fff3a1 !important;
+  color: #5c4700 !important;
+  border: 1px solid #e6c200;
+}
+
+.note-badge-pink {
+  background-color: #ffd1e3 !important;
+  color: #7a123b !important;
+  border: 1px solid #f27aa8;
+}
+
+/* 経過日数バッジ */
+.note-elapsed-days {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 4px;
+  background-color: #eef2ff;
+  color: #3730a3;
+}

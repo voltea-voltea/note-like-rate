@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "note スキ率チェッカー",
+  "version": "1.0.0",
+  "description": "noteのダッシュボードにスキ率と投稿日を表示し、高スキ率の記事をハイライトします。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://note.com/sitesettings/stats*",
+        "https://note.com/dashboard*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
